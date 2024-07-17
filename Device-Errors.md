@@ -7,3 +7,5 @@ This screen enables viewing device errors that haven't been uploaded to the serv
 
 
 ![](Images/screens/5_device_error.png)
+
+![](Images/screens/6_device_error_detail_1.png)
