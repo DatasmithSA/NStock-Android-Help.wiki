@@ -11,5 +11,11 @@
    - [Device Info](Device-Info)
    - [Device Errors](Device-Errors)
    - [Authorization](Authorization)
-   - [Load Validation]
-   - [Loading]
+   - Load Validation
+     - [Shipment Number](Shipment-Number)
+     - [New Pallet](New-Pallet)
+     - [Item Number or Barcode](Item-Number-or-Barcode)
+     - [Item Details](Item-Details)
+     - [Report Load Assignment List](Report-Load-Assignment-List)
+     - [Report Load Assignment Detail](Report-Load-Assignment-Detail)
+   - Loading
