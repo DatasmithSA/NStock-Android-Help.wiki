@@ -6,6 +6,10 @@ The Main Menu provides several options to the user, such logging and out, viewin
 
         * **Login:** clicking on this item opens the Operator Login screen allowing the driver to login with their operator username and password.  
 
+        * **Load Validation** validate all items in pallets using item number or barcode.
+
+        * **Loading** items from pallets in delivery trucks.
+
         * **Settings:** opens the Settings screen that allows for configuring the application. Authorization will be required there is no operator
           logged in or if the current operator does not have the required permissions. Authorization can be only granted by an operator with the 
           Supervisor role set on the server.
