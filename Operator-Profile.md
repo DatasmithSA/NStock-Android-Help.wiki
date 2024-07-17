@@ -7,9 +7,9 @@ The following information is provided:
 **Operator Identifier:** the unique number of the operator on the system.
 * **Operator Name:** the name of the operator which does not need to be unique on the system.
 * **Allow Load Validation:** whether or not the operator is allowed for Load Validation on the device using the option from the Main Menu. If this 
-  setting is disabled, Load Validation does not display in main menu.
+  setting is disabled, Load Validation does not display on main menu.
 * **Allow Loading:** whether or not the operator is allowed for Loading on the device using the option from the Main Menu. If this 
-  setting is disabled, Loading does not display in main menu.
+  setting is disabled, Loading does not display on main menu.
 * **Allow Edit Device Config:** this setting dictates whether an operator is allowed to edit the application Settings which can be accessed from the Main 
   Menu. If this setting is disabled, the settings can still be edited, but will require authorization from an Operator with the Supervisor role.
 * **Allow View Device Info:** whether or not the operator is allowed to open the device information screen from the main menu. If this setting is 
