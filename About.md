@@ -24,4 +24,4 @@ The NStock mobile app is used by delivery drivers when loading stock from WMS. M
    * **Load Validation** here validate all items and put them in pallets.
     * **Loading** validate items at the time of loading in truck.
 
-![](Images/screens/07_About.png)
+![](Images/screens/15_about_app.png)
