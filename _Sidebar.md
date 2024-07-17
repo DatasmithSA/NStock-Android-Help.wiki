@@ -11,3 +11,5 @@
    - [Device Info](Device-Info)
    - [Device Errors](Device-Errors)
    - [Authorization](Authorization)
+   - [Load Validation]
+   - [Loading]
