@@ -2,9 +2,10 @@
 
 * [Home](Home)
 * [About](About)
+* [Operator Login](Operator-Login)
+
 * [Mobile Screens](Mobile-Screens)
    - [Main Menu](Main-Menu)
-   - [Operator Login](Operator-Login)
    - [Operator Profile](Operator-Profile)
    - [Settings](Settings)
    - [Device Info](Device-Info)
