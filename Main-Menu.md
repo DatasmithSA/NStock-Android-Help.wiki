@@ -4,7 +4,7 @@ The Main Menu provides several options to the user, such logging and out, viewin
 
 **Main Menu options:** 
 
-        * **Login:** clicking on this item opens the Operator Login screen allowing the driver to login with their operator username and password.  
+* **Login:** clicking on this item opens the Operator Login screen allowing the driver to login with their operator username and password.  
 
         * **Load Validation** validate all items in pallets using item number or barcode.
 
