@@ -22,4 +22,5 @@ The following information is provided:
 * **Location Longitude:** the latitude of the current location of the device. The location is retrieved from the GPS receiver if it is enabled and available, otherwise it is retrieved from the network provider (using triangulation based on closest cell phone towers).
 
 
-![](Images/screens/8_device_info.png)
+
+<img height="500" src="Images/screens/8_device_info.png">
