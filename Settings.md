@@ -29,7 +29,6 @@ The following settings are available on this screen:
    * **Log Off Timeout Seconds:** it display seconds for timeout in API call.
  
 
+<img height="500" src="Images/screens/2_setting_screen_1.png">
 
-![](Images/screens/2_setting_screen_1.png)
-
-![](Images/screens/2_setting_screen_2.png)
+<img height="500" src="Images/screens/2_setting_screen_2.png">
