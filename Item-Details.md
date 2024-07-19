@@ -7,4 +7,6 @@
 3. Barcode : You have to enter Barcode.
 4. Expiry Date : You have to choose Expiry Date.
 
-![](Images/screens/loadValidation/4_item_detail_for_pallet.png)
+
+<img height="500" src="Images/screens/loadValidation/4_item_detail_for_pallet.png">
+
