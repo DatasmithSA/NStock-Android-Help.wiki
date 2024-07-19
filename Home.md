@@ -1,7 +1,5 @@
 ### NStock-Android Mobile App Help
 
-<img height="200" src="Images/nstock_Logo64.png">
-
 <p align="center"><img src="Images/logo-01.png"></p>
 
 This wiki provides help documentation for the NStock-Android Mobile App
