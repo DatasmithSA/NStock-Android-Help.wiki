@@ -19,4 +19,6 @@ The following information is provided:
 * **Date Created:** the date when the operator was created not the system.
 
 N.B. the above permissions only apply for regular Operators with the Driver role. An Operator with the Supervisor role will be granted all of the above permissions by default regardless of the permission set for the Operator i.e. assigning the Supervisor role to the Operator will override any individual permissions set for the Operator.
-<p align="center" style="height: 200px;"><img src="Images/screens/4_operator_profile.png"></p>
+
+<img height="500" src="Images/screens/4_operator_profile.png">
+
