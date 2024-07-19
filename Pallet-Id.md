@@ -2,7 +2,7 @@
 
 This screen gives option to enter PalletId.
 
-![](Images/screens/loading/2_pallet_id_Screen.png)
+<img height="500" src="Images/screens/loading/2_pallet_id_Screen.png">
 
 
 
