@@ -21,8 +21,8 @@ The Main Menu provides several options to the user, such logging and out, viewin
 
 * **Exit:** closes the NStock Mobile App.
 
-<img height="50" src="Images/screens/13_main_screen_1.png">
+<img height="500" src="Images/screens/13_main_screen_1.png">
 
-<img height="50" src="Images/screens/14_main_menu_2.png">
+<img height="500" src="Images/screens/14_main_menu_2.png">
 
 
