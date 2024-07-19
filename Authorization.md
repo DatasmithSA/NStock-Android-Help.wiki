@@ -6,4 +6,5 @@ This screen essentially functions the same as the Operator Login screen. The ope
 
 If successful, this screen will close and continue to the next screen which was initially required to be opened. An appropriate error message is shown if the if the operation was not successful e.g. if an invalid Operator Identifier and/or Password were entered or if the operator provided does not have the Supervisor role assigned which is required to authorize the operation.
 
-![](Images/screens/16_operator_authorization.png)
+<img height="500" src="Images/screens/16_operator_authorization.png">
+
