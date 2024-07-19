@@ -6,4 +6,5 @@ Each Operator has a unique number by which they are identified. This number refe
 
 If successful, this screen will close and return the operator to the Main Menu. An appropriate error message is shown if the operation was not successful e.g. if an invalid Operator Identifier and/or Password were entered.
 
-![](Images/screens/1_login_screen.png)
+#![](Images/screens/1_login_screen.png)
+<img height="50" src="Images/screens/1_login_screen.png">
