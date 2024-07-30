@@ -11,6 +11,11 @@
    - [Device Info](Device-Info)
    - [Device Errors](Device-Errors)
    - [Authorization](Authorization)
+   - Stock Take
+     - [Stock Take List](Stock-Take-List)  
+     - [Select Stock Take Number](Select-Stock-Take-Number)  
+     - [Stock Take Product](Stock-Take-Product)  
+     - [Product Detail Stock Take](Product-Detail-Stock-Take)
    - Load Validation
      - [Shipment Number](Shipment-Number)
      - [New Pallet](New-Pallet)
