@@ -3,4 +3,4 @@
 * This screen gives you list of stock takes.
 * For that list you need to click on DOWNLOAD button, which is display in bottom of the screen.
 
-![](Images/screens/stockTake/1_stock_take_list.png)
+<img height="500" src="Images/screens/stockTake/1_stock_take_list.png">
