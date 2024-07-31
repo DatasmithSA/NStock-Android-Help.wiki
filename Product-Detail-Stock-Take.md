@@ -1,4 +1,4 @@
-![](Images/ok_zim_app_logo.webp)
+![](Images/nstock_logo.png)
 
 
 1. Barcode  : This display Barcode.
@@ -15,12 +15,15 @@
 
 * NOTE : Just need to add Quantity in 2nd and 3rd count, other all details are displays there.
 
-![](Images/screens/takeOn/5_after_barcode_prodcut_Detail.png)
+<img height="500" src="Images/screens/stockTake/5_stock_take_item_details.png">
 
-![](Images/screens/takeOn/7_2nd_count_product_detail.png)
 
-![](Images/screens/takeOn/8_3rd_count_item_detail.png)
+<img height="500" src="Images/screens/stockTake/8_stock_take_item_details_count_2.png">
+
+<img height="500" src="Images/screens/stockTake/11_product_detail_count_3.png">
+
 
 * At the end if your count is match than it will display dialog.
 
-![](Images/screens/takeOn/9_stock_take_done.png)
+<img height="500" src="Images/screens/stockTake/Screenshot_20240731_113242.png">
+
