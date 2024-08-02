@@ -1,4 +1,4 @@
-![](Images/logo_2.png)
+![](Images/nstock_logo.png)
 
 This screen allows for viewing the currently logged in operator profile and permissions they have been assigned.
 
