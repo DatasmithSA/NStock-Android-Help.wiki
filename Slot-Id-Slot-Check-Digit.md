@@ -1,4 +1,4 @@
-![](Images/ok_zim_app_logo.webp)
+![](Images/nstock_logo.png)
 
 This screen gives you two boxes for entering information,
 1. Slot Id : Enter Slot Id
