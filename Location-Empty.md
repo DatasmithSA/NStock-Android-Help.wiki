@@ -1,4 +1,4 @@
-![](Images/ok_zim_app_logo.webp)
+![](Images/nstock_logo.png)
 
 This screen gives you two options, click on "Yes" button if you don't have location and "No" If you have location.
 When you click "Yes" than it displays dialog for empty locaion confirmation.
