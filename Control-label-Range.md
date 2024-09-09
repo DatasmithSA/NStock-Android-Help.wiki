@@ -1,4 +1,4 @@
-![](Images/ok_zim_app_logo.webp)
+![](Images/nstock_logo.png)
 
 * In this screen you need to enter range.
 
