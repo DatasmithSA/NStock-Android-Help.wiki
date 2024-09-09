@@ -24,6 +24,12 @@
      - [Select Stock Take Number](Select-Stock-Take-Number)  
      - [Stock Take Product](Stock-Take-Product)  
      - [Product Detail Stock Take](Product-Detail-Stock-Take)
+   - Offloading
+     - [New Order](New-Order)
+     - [PO Number](PO-Number)
+     - [Control Label Range](Control-label-Range)
+     - [Item Number](Item-Number)
+     - [Next Item](Next-Item)
    - Load Validation
      - [Shipment Number](Shipment-Number)
      - [New Pallet](New-Pallet)
