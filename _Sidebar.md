@@ -43,6 +43,7 @@
      - [Scan Pallet Id](Scan-Pallet-Id)
      - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
      - [Bin Available](Bin-Available)
+
    - Replenishment
      - [New Replenishment](New-Replenishment)
      - [PickUp Location Check Digit Replenishment](PickUp-Location-Check-Digit-Replenishment)
