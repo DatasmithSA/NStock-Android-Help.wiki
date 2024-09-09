@@ -30,6 +30,32 @@
      - [Control Label Range](Control-label-Range)
      - [Item Number](Item-Number)
      - [Next Item](Next-Item)
+   - Receiving
+     - [New Order Receiving](New-Order-Receiving)
+     - [PO Number Receiving](PO-Number-Receiving)
+     - [Item Number Receiving](item-Number-Receiving) 
+     - [Pallet Count Receiving](Pallet-Count-Receiving)
+     - [Control Number Receiving](Control-Number-Receiving)
+     - [Item Quantity Code Date Receiving](Item-Quantity-Code-Date-Receiving)
+     - [Batch Code Receiving](Batch-Code-Receiving)
+     - [Another Item Receiving](Another-Item-Receiving)
+   - PutAway
+     - [Scan Pallet Id](Scan-Pallet-Id)
+     - [Scan Bin Check Digit](Scan-Bin-Check-Digit)
+     - [Bin Available](Bin-Available)
+   - Replenishment
+     - [New Replenishment](New-Replenishment)
+     - [PickUp Location Check Digit Replenishment](PickUp-Location-Check-Digit-Replenishment)
+     - [Scan PalletId Replenishment](Scan-PalletId-Replenishment)
+     - [Destination Location](Destination-Location)
+   - Picking
+     - [New Order Picking](New-Order-Picking)
+     - [Pick Location Picking](Pick-Location-Picking)
+     - [Trolley Number Picking](Trolley-Number-Picking)
+     - [Barcode Picking](Barcode-Picking)
+     - [Batch Code Picking](Batch-Code-Picking)
+     - [Pick Cases Picking](Pick-Cases-Picking)
+     - [New Trolley Number Picking](New-Trolley-Number-Picking)
    - Load Validation
      - [Shipment Number](Shipment-Number)
      - [New Pallet](New-Pallet)
