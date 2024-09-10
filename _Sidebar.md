@@ -22,6 +22,7 @@
    - Stock Take
      - [Stock Take List](Stock-Take-List)  
      - [Select Stock Take Number](Select-Stock-Take-Number)  
+     - [Check Location](Check-Location)
      - [Stock Take Product](Stock-Take-Product)  
      - [Product Detail Stock Take](Product-Detail-Stock-Take)
    - Offloading
