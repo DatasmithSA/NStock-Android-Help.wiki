@@ -2,4 +2,4 @@
 
 This screen gives you option to enter PO (Purchase Order) Number.
 
-![](Images/screens/cycleCount/6_cc_enter_pallet_id.png)
+![](Images/screens/cycleCount/2_enter_po_number.png)
