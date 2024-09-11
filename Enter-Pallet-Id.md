@@ -2,4 +2,4 @@
 
 This screen gives you option to enter Pallet Id.
 
-![](Images/screens/cycleCount/6_cc_enter_pallet_id.png)
+![](Images/screens/cycleCount/5_scan_pallet_id.png)
