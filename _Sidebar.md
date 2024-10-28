@@ -21,6 +21,9 @@
      - [New Slot Id](New-Slot-Id)
    - Stock Take
      - [Stock Take List](Stock-Take-List)  
+     - [Download Stock Take Products](Download-Stock-Take-Products)
+     - [Download Stock Take Entries](Download-Stock-Take-Entries)
+     - [Display Stock Take Entries](Display-Stock-Take-Entries)
      - [Select Stock Take Number](Select-Stock-Take-Number)  
      - [Check Location](Check-Location)
      - [Stock Take Product](Stock-Take-Product)  
