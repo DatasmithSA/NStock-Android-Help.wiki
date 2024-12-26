@@ -12,13 +12,12 @@
    - [Device Errors](Device-Errors)
    - [Authorization](Authorization)
    - Cycle Count
-     - [New Count](New-Count)
-     - [Slot Id Slot Check Digit](Slot-Id-Slot-Check-Digit)
-     - [Location Empty](Location-Empty)
-     - [Enter Item Number/Barcode](Enter-Item-Number/Barcode)
+     - [Cycle Count List](Cycle-Count-List)
+     - [Display Location](Display-Location)
      - [Enter Pallet Id](Enter-Pallet-Id)
-     - [Item Quantity](Item-Quantity)
-     - [New Slot Id](New-Slot-Id)
+     - [Pallet Detail](Pallet-Detail)
+     - [CC Item Detail](CC-Item-Detail)
+     - [Variance List](Variance-List)
    - Stock Take
      - [Stock Take List](Stock-Take-List)  
      - [Download Stock Take Products](Download-Stock-Take-Products)
