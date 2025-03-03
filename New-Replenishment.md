@@ -1,6 +1,5 @@
 ![](Images/nstock_logo.png)
 
-* This screen gives you two options "Yes" and "No".
-* If you want to do Replenishment process than click on "Yes" button, otherwise click on "No" button. 
+* In this screen if you want to do Replenishment process than click on "CONTINUE" button. 
 
-![](Images/screens/replenishment/1_new_replenishment.png)
+![](Images/screens/replenishment/1_new_replenishment_1.png)
