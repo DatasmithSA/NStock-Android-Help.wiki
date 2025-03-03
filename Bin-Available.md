@@ -1,10 +1,8 @@
 ![](Images/nstock_logo.png)
 
-* This screen gives you options "Yes" and "No".
-* If Bin is available than click on "Yes" button, otherwise click on "No" button. 
+* If there is a bin available than press CONTINUE button.
+![](Images/screens/putaway/3_bin_available_putaway_1.png)
 
-![](Images/screens/putaway/3_bin_available_putaway.png)
-
-* If you choose No than it displays below dialog.
-![](Images/screens/putaway/4_sin_bin_dialog_putaway.png)
+* If you choose cross on the top right than it displays below dialog.
+![](Images/screens/putaway/3_bin_Available_close_2.png)
 

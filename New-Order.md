@@ -1,6 +1,5 @@
 ![](Images/nstock_logo.png)
 
-This screen gives you "Yes" and "No" options.
-If you want to do Offloading process than click on "Yes" button, otherwise click on "No" button. 
+Peress CONTINUE button for proceed to next PO entry.
 
-![](Images/screens/offloading/1_new_order.png)
+![](Images/screens/offloading/1_new_order_1.png)
