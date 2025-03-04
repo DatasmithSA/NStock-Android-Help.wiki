@@ -3,13 +3,13 @@
 * This screen displays some information related to item, to Pick this item you need to enter Batch Code.
 
 1. Sales Order : This display Sales Order Number.
-2. Customer Number : This display Customer Number.
-3. Trolley Number : This display Trolley Number.
-4. Item Description : This display Item Description.
-4. Batch Code : You have to enter Batch Code.
+2. Delivery Location : This display Delivery Location.
+3. Pick Container Number : This display Pick Container Number.
+4. Pick / Remaining : This display Number of Items Picker and Remaining.
+5. Item Description : You have to enter Item Description.
 
 
-![](Images/screens/picking/5_batch_code_picking.png)
+![](Images/screens/picking/5_batch_code_picking_1.png)
 
 * Skip : If you select SKIP button, your picking process skip this item.
 
