@@ -59,7 +59,7 @@
      - [Barcode Picking](Barcode-Picking)
      - [Batch Code Picking](Batch-Code-Picking)
      - [Pick Cases Picking](Pick-Cases-Picking)
-     - [New Trolley Number Picking](New-Trolley-Number-Picking)
+     - [New Pick Container Number](New-Pick-Container-Number)
    - Load Validation
      - [Shipment Number](Shipment-Number)
      - [New Pallet](New-Pallet)
