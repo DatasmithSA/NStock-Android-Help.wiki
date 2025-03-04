@@ -3,8 +3,8 @@
 * This screen displays some information related to item, to Pick this item you need to enter Quantity in number.
 
 1. Sales Order : This display Sales Order Number.
-2. Customer Number : This display Customer Number.
-3. Trolley Number : This display Trolley Number.
+2. Delivery Location : This display Delivery Location.
+3. Pick Container Number : This display Pick Container Number.
 4. Picked-Remaining : This displays total picked items and total remaining items.
 5. Item Description : This display Item Description.
 6. Order Total : This display Order Total.
@@ -12,7 +12,7 @@
 
 
 
-![](Images/screens/picking/7_picked_quantity_picking.png)
+![](Images/screens/picking/7_picked_quantity_picking_1.png)
 
 
 
