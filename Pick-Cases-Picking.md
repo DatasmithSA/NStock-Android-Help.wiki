@@ -18,11 +18,11 @@
 
 * Short : If you select SHORT button, your picking process SHORT this item.
 
-![](Images/screens/picking/8_picked_quantity_short_dialog_picking.png) 
+![](Images/screens/picking/11_short_dialog.png) 
 
-* New Trolley : If you select NEW TROLLEY button, it will open dialog.
-  * After adding the new Trolley Number, it will be replaced with old trolley number.
-  * If you select Yes button in dialog, it will print old trolley number.  
-  * If you select No button, it simply opens dialog without print old trolley number.
+* New : If you select NEW button, it will open dialog for New Pick Container.
+  * After adding the New Pick Container Number, it will be replaced with old pick container number.
+  * This will open New Pick Container Screen
 
-![](Images/screens/picking/9_picked_quantity_new_trolley_print_label_picking.png)
+
+![](Images/screens/picking/10_new_trolley_picking_1.png)
