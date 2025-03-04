@@ -55,7 +55,7 @@
    - Picking
      - [New Order Picking](New-Order-Picking)
      - [Pick Location Picking](Pick-Location-Picking)
-     - [Trolley Number Picking](Trolley-Number-Picking)
+     - [Pick Container Number](Pick-Container-Number)
      - [Barcode Picking](Barcode-Picking)
      - [Batch Code Picking](Batch-Code-Picking)
      - [Pick Cases Picking](Pick-Cases-Picking)
