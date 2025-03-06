@@ -69,5 +69,5 @@
      - [Report Load Assignment Detail](Report-Load-Assignment-Detail)
    - Loading
      - [Shipment Number](Shipment-Number)
-     - [Pallet Id](Pallet-Id)
+     - [Pick Container Id](Pick-Container-Id)
      - [Pallets Load Report](Pallets-Load-Report)
