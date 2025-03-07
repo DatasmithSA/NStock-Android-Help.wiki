@@ -5,7 +5,7 @@ If you want to create new pallet than click on "Continue" button, otherwise clic
 
 <img height="500" src="Images/screens/loadValidation/2_new_pallet_1.png">
 
-<img height="500" src="Images/screens/loadValidation/5_dialog_complete_pallet_1.png">
+<img height="500" src="Images/screens/loadValidation/17_no_items_pallet.png">
 
 
 
