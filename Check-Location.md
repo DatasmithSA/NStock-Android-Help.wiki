@@ -14,7 +14,14 @@
    5. Level: You have to enter Level value.
 
 
-![](Images/screens/stockTake/ new_slot_look_up_location.png)
+![](Images/screens/stockTake/new_slot_look_up_location.png)
+
+* After press continue button it will show No Location dialog.
+  If you don't have location than choose YES
+  otherwise choose NO
+
+![](Images/screens/stockTake/new_set_locatio _fullname_is_empty_dialog.png)
+
 
 
 
