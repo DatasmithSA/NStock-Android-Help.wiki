@@ -24,6 +24,7 @@
      - [Enter Stock Take Item Number/Barcode](Enter-Stock-Take-Item-Number/Barcode)
      - [Download Stock Take Products](Download-Stock-Take-Products)
      - [Select Stock Take Number](Select-Stock-Take-Number)  
+     - [Stock Take Entries](Stock-Take-Entries)  
      - [Stock Take Product](Stock-Take-Product)  
      - [Product Detail Stock Take](Product-Detail-Stock-Take)
    - Offloading
