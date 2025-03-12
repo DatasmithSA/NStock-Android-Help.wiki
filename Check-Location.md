@@ -20,7 +20,7 @@
   If you don't have location than choose YES
   otherwise choose NO
 
-![](Images/screens/stockTake/new_set_locatio_fullname_is_empty_dialog.png)
+![](Images/screens/stockTake/new_set_location_fullname_is_empty_dialog.png)
 
 
 
