@@ -12,4 +12,9 @@
 
 ![](Images/screens/cycleCount/10_empty_location_dialog.png)
 
+* Same operator can not use same location again for count, if they enter same location than it display error dialog.
+new_2nd_Count_using_diff_operator
+![](Images/screens/cycleCount/new_2nd_Count_using_diff_operator.png)
+
+
 
