@@ -22,7 +22,6 @@
      - [Stock Take List](Stock-Take-List)  
      - [Check Location](Check-Location)
      - [Download Stock Take Products](Download-Stock-Take-Products)
-     - [Display Stock Take Entries](Display-Stock-Take-Entries)
      - [Select Stock Take Number](Select-Stock-Take-Number)  
      - [Stock Take Product](Stock-Take-Product)  
      - [Product Detail Stock Take](Product-Detail-Stock-Take)
