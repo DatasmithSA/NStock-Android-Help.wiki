@@ -1,4 +1,4 @@
-
+![](Images/nstock_logo.png)
 
 * For download stock take entries you need to enter Zone and Aisle.
 
