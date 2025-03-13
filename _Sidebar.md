@@ -22,6 +22,7 @@
      - [Stock Take List](Stock-Take-List)  
      - [Check Location](Check-Location)
      - [Enter Stock Take Item Number/Barcode](Enter-Stock-Take-Item-Number/Barcode)
+     - [Download Stock Take Entries](Download-Stock-Take-Entries)
      - [Download Stock Take Products](Download-Stock-Take-Products)
      - [Stock Take Entries](Stock-Take-Entries)  
      - [Stock Take Product](Stock-Take-Product)  
