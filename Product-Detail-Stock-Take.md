@@ -16,12 +16,14 @@
 
 * NOTE : Just need to add Quantity in 2nd and 3rd count, other all details are displays there.
 
-<img height="500" src="Images/screens/stockTake/new_slot_onlie_user_item_Details.png">
+<img height="500" src="Images/screens/stockTake/count.png">
 
 
 <img height="500" src="Images/screens/stockTake/8_stock_take_item_details_count_2.png">
 
-<img height="500" src="Images/screens/stockTake/11_product_detail_count_3.png">
+<img height="500" src="Images/screens/stockTake/no_match_count.png">
+
+<img height="500" src="Images/screens/stockTake/count_3_st_new.png">
 
 
 * At the end if your count is match than it will display dialog.
