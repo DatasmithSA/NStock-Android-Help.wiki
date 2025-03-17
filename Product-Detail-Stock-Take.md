@@ -16,7 +16,7 @@
 
 * NOTE : Just need to add Quantity in 2nd and 3rd count, other all details are displays there.
 
-<img height="500" src="Images/screens/stockTake/count.png">
+<img height="500" src="Images/screens/stockTake/Count1_st_new.png">
 
 
 <img height="500" src="Images/screens/stockTake/8_stock_take_item_details_count_2.png">
