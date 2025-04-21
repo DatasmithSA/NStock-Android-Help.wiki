@@ -1,7 +1,7 @@
 ![](Images/nstock_logo.png)
 
 This image represents list of cycle count with Download button. You can choose any one cycle count at a time. 
-* When you click on Continue button, it will open Cycle Count Location screen,
+* When you click on Continue button, it will open Cycle Count Location screen.
 
 <img height="500" src="Images/screens/cycleCount/1_new_cycle_count_1.png">
 
