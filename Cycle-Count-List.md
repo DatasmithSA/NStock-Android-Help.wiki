@@ -7,6 +7,7 @@ This image represents list of cycle count with Download button. You can choose a
 
 
 * If no cycle count entry is assigned than it display dialog.
+* You can assign cycle count from website.
 
 <img height="500" src="Images/screens/cycleCount/6_nbew_no_cycle_count_entries.png">
 
