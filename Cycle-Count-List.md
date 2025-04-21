@@ -1,6 +1,6 @@
 ![](Images/nstock_logo.png)
 
-This image represents list of cycle count with Download button.
+This image represents list of cycle count with Download button. You can choose any one cycle count at a time. 
 
 <img height="500" src="Images/screens/cycleCount/1_new_cycle_count_1.png">
 
