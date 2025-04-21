@@ -12,9 +12,9 @@
 
 <img height="500" src="Images/screens/cycleCount/10_empty_location_dialog.png">
 
-* Same operator can not use same location again for count, if they enter same location than it display error dialog.
+* Using this Skip button the cycle count is skip for this particular location 
 
-<img height="500" src="Images/screens/cycleCount/new_2nd_Count_using_diff_operator.png">
+<img height="500" src="Images/screens/cycleCount/9_skip_location_dialog.png">
 
 
 
