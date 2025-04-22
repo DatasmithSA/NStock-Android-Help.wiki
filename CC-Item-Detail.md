@@ -2,4 +2,4 @@
 
 * This screen display when you enter pallet and press continue button for item detail.
 
-![](Images/screens/cycleCount/11_new_pallet_Details.png)
+<img height="500" src="Images/screens/cycleCount/11_new_pallet_Details.png">
