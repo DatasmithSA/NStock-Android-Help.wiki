@@ -22,5 +22,14 @@
        *  **Authorization:** screen presented to the operator if they don't have access to a certain feature. In such a case an operator with a 
           Supervisor role is required to enter their credentials in order for the application to continue to the required step e.g. accessing the 
           application settings.
+       * **OffLoading** before receiving for validate item this process needs to done.
+       * **Cycle Count** a quick count of a certain section of the warehouse to validate that the expected pallets are in the expected slots in the 
+         warehouse.
+       * **StockTake** in a warehouse serves the purpose of counting all the stock in all the slots across the warehouse.
+       * **Receiving** receive items from warehouse to loading truck.
+       * **Labelling** print label of pallets and items and stick it.
+       * **Putaway** scan item and put it.
+       * **Replenishment** change item location in warehouse.
+       * **Picking** retrieving specific items from inventory (picking) and preparing them for shipment
        * **Load Validation** validate all items in pallets using item number or barcode.
        * **Loading** items from pallets in delivery trucks.
