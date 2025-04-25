@@ -6,6 +6,23 @@ The Main Menu provides several options to the user, such logging and out, viewin
 
 * **Login:** clicking on this item opens the Operator Login screen allowing the driver to login with their operator username and password.  
 
+* **OffLoading** before receiving for validate item this process needs to done.
+
+* **Cycle Count** a quick count of a certain section of the warehouse to validate that the expected pallets are in the expected slots in the 
+     warehouse.
+
+* **StockTake** in a warehouse serves the purpose of counting all the stock in all the slots across the warehouse.
+
+* **Receiving** receive items from warehouse to loading truck.
+
+* **Labelling** print label of pallets and items and stick it.
+
+* **Putaway** scan item and put it.
+
+* **Replenishment** change item location in warehouse.
+
+* **Picking** retrieving specific items from inventory (picking) and preparing them for shipment
+
 * **Load Validation** validate all items in pallets using item number or barcode.
 
 * **Loading** items from pallets in delivery trucks.
