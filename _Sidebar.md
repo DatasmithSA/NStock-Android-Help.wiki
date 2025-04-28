@@ -16,7 +16,7 @@
      - [Display Location](Display-Location)
      - [Enter Pallet Id](Enter-Pallet-Id)
      - [Pallet Detail](Pallet-Detail)
-     - [CC Item Detail](CC-Item-Detail)
+     - [Cycle Count Item Detail](Cycle-Count-Item-Detail)
      - [Variance List](Variance-List)
    - Stock Take
      - [Stock Take List](Stock-Take-List)  
