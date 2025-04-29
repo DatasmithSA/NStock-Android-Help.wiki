@@ -9,7 +9,17 @@ The following settings are available on this screen:
 
    * **App Version:** the version of the application that is currently running on the device.
    * **Delivery Disclaimer:** the disclaimer message that is shown to the receiver on the signature capture screen.
-   * **Web Service Base Url:** the URL of the web service through which the mobile app communities with the server.
+   * **Master API Url:** the URL of the web service through which the mobile app communities with the server by default use this url.
+   * **Cycle Count Url:** this URL of the web service use for only cycle count process in the mobile app with the server.
+   * **Labeling Url:** this URL of the web service use for only labeling process in the mobile app with the server.
+   * **Loading Url:** this URL of the web service use for only loading process in the mobile app with the server.
+   * **Load validation Url:** this URL of the web service use for only load validation process in the mobile app with the server.
+   * **Offloading Url:** this URL of the web service use for only offloading process in the mobile app with the server.
+   * **Picking Url:** this URL of the web service use for only Picking process in the mobile app with the server.
+   * **Putaway Url:** this URL of the web service use for only Putaway process in the mobile app with the server.
+   * **Receiving Url:** this URL of the web service use for only Receiving process in the mobile app with the server.
+   * **Replenishment Url:** this URL of the web service use for only Replenishment process in the mobile app with the server.
+   * **Stock Take Url:** this URL of the web service use for only Stock Take process in the mobile app with the server.
    * **Connection Timeout:** the web request timeout in milliseconds to the web service.
    * **Socket Timeout:** the socket (TCP/IP) connection timeout in milliseconds to the web service.
    * **User Name:** the user name to use when authenticating against the web service.
