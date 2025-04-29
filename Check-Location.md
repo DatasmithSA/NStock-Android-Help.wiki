@@ -4,7 +4,7 @@
 * There are two option
 1. Slot Full Name :  You need to add full location. Like (Zone-Aisle-Bay-Bin) 
 
-![](Images/screens/stockTake/new_2_slot_full_name_location.png)
+<img height="500" src="Images/screens/stockTake/new_2_slot_full_name_location.png">
 
 2. Slot Lookup :
    1. Zone: You have to enter Zone value.
