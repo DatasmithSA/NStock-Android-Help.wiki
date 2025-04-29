@@ -2,4 +2,4 @@
 
 * You have to enter Control Number here.
 
-![](Images/screens/receiving/6_control_number_receiving.png)
+<img height="500" src="Images/screens/receiving/6_control_number_receiving.png">
