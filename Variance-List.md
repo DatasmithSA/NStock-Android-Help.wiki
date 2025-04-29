@@ -17,6 +17,8 @@
 * Moved from :  It display slot number (Zone-Aisel-Bay-Bin) item, here expected slot is not available. So, this is different slot not match with expected 
   it is actual slot.
 
+* Empty : It display checkbox with tick mark if location is empty. 
+
 
 
 
