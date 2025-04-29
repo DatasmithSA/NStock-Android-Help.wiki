@@ -6,5 +6,5 @@
 
 * If your item number /barcode is not correct than it showing below dialog.
 
-![](Images/screens/receiving/11_wrong_item_number.png)
+<img height="500" src="Images/screens/receiving/11_wrong_item_number.png">
  
