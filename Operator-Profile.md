@@ -20,5 +20,5 @@ The following information is provided:
 
 N.B. the above permissions only apply for regular Operators with the Driver role. An Operator with the Supervisor role will be granted all of the above permissions by default regardless of the permission set for the Operator i.e. assigning the Supervisor role to the Operator will override any individual permissions set for the Operator.
 
-<img height="500" src="Images/screens/4_operator_profile.png">
+<img height="500" src="Images/screens/operator_profile_new.png">
 
