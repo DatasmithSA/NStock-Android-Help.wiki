@@ -2,4 +2,4 @@
 
 * For download stock take entries you need to enter Zone and Aisle.
 
-![](Images/screens/stockTake/15_stock_take_zone_aisle.png)
+<img height="500" src="Images/screens/stockTake/15_stock_take_zone_aisle.png">
