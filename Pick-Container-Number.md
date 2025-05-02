@@ -6,5 +6,4 @@
 2. Delivery Location : This display Delivery Location.
 3. Pick Container Number : You have to enter Pick Container Number.
 
-
-![](Images/screens/picking/3_pick_continer_number.png)
+<img height="500" src="Images/screens/picking/3_pick_continer_number.png">
