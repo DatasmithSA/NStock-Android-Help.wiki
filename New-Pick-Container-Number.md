@@ -6,4 +6,4 @@
 2. Delivery Location : This display Delivery Location.
 3. New Pick Container Number : You have to enter New Pick Container Number.
 
-![](Images/screens/picking/10_new_trolley_picking_1.png)
+<img height="500" src="Images/screens/picking/10_new_trolley_picking_1.png">
