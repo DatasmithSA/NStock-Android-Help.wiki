@@ -2,4 +2,5 @@
 
 * PalletId : You have to enter PalletId here.
 
-![](Images/screens/putaway/1_pallet_id_putaway.png)
+<img height="500" src="Images/screens/putaway/1_pallet_id_putaway.png">
+
