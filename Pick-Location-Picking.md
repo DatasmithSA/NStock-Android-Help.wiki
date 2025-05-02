@@ -8,4 +8,4 @@
 4. Bay and Bin : This display Bay and Bin.
 5. Check Digit :  You have to enter location Slot Check Digit.
 
-![](Images/screens/picking/8_delivery_location.png)
+<img height="500" src="Images/screens/picking/8_delivery_location.png">
