@@ -7,4 +7,5 @@
 3. Location Bay Bin : This display Bay and Bin value.
 4. Check Digit :  You have to enter location Slot Check Digit.
 
-![](Images/screens/putaway/2_check_digit_putaway.png)
+<img height="500" src="Images/screens/putaway/2_check_digit_putaway.png">
+
