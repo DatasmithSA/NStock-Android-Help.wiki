@@ -8,4 +8,4 @@
 4. Barcode/Item Number : You have to enter Barcode/Item Number.
 
 
-![](Images/screens/picking/4_barcode_item_number_picking_1.png)
+<img height="500" src="Images/screens/picking/4_barcode_item_number_picking_1.png">
