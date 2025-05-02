@@ -12,7 +12,7 @@
 
 
 
-![](Images/screens/picking/7_picked_quantity_picking_1.png)
+<img height="500" src="Images/screens/picking/7_picked_quantity_picking_1.png">
 
 
 
