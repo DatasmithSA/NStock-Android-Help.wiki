@@ -8,14 +8,16 @@
 4. Pick / Remaining : This display Number of Items Picker and Remaining.
 5. Item Description : You have to enter Item Description.
 
+<img height="500" src="Images/screens/picking/5_batch_code_picking_1.png">
 
-![](Images/screens/picking/5_batch_code_picking_1.png)
 
 * Skip : If you select SKIP button, your picking process skip this item.
 
-![](Images/screens/picking/6_batch_code_skip_dialog_picking.png)
+<img height="500" src="Images/screens/picking/6_batch_code_skip_dialog_picking.png">
+
 
 * Short : If you select SHORT button, your picking process SHORT this item.
 
-![](Images/screens/picking/5_batch_code_short_dialog_picking.png)
+<img height="500" src="Images/screens/picking/5_batch_code_short_dialog_picking.png">
+
 
