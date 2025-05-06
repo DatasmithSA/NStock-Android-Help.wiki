@@ -9,3 +9,7 @@
 
 
 <img height="500" src="Images/screens/picking/4_barcode_item_number_picking_1.png">
+
+
+<img height="500" src="Images/screens/picking/short_barcode_dialog_new.png">
+
