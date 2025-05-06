@@ -10,6 +10,7 @@
 
 <img height="500" src="Images/screens/picking/4_barcode_item_number_picking_1.png">
 
+* Short : Showing short dialog for shorting items in picking process.
 
 <img height="500" src="Images/screens/picking/short_barcode_dialog_new.png">
 
