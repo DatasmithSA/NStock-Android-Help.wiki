@@ -13,7 +13,7 @@
 
 * Skip : If you select SKIP button, your picking process skip this item.
 
-<img height="500" src="Images/screens/picking/6_batch_code_skip_dialog_picking.png">
+<img height="500" src="Images/screens/picking/skip_dialog_picking.png">
 
 
 * Short : If you select SHORT button, your picking process SHORT this item.
