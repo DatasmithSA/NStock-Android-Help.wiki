@@ -18,7 +18,7 @@
 
 * Short : If you select SHORT button, your picking process SHORT this item.
 
-<img height="500" src="Images/screens/picking/11_short_dialog.png">
+<img height="500" src="Images/screens/picking/short_batch_code_picking.png">
 
 
 
