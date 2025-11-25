@@ -30,7 +30,7 @@
    - Offloading
      - [New Order](New-Order)
      - [PO Number](PO-Number)
-     - [Control Label Range](Control-label-Range)
+     - [Number of pallets](Number-Of-Pallets)
      - [Item Number](Item-Number)
      - [Next Item](Next-Item)
    - Receiving
