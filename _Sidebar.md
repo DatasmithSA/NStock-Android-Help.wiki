@@ -62,6 +62,7 @@
      - [Pick Cases Picking](Pick-Cases-Picking)
      - [New Pick Container Number](New-Pick-Container-Number)
    - Load Validation
+     - [Load Validation Headers List](Load-Validation-Headers-List)
      - [Shipment Number](Shipment-Number)
      - [New Pallet](New-Pallet)
      - [Item Number or Barcode](Item-Number-or-Barcode)
