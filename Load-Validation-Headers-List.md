@@ -4,7 +4,7 @@ This image represents list of load validation headers with Download button. You 
 
 <img height="500" src="Images/screens/loadValidation/19_load_validation_header_list.png.png">
 
-* When you click on Continue button, it will display latest load validation list.
+* When you click on Download button, it will display latest load validation list.
 
 
 * It display dialog when no load validation is assign.
